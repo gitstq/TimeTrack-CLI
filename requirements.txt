@@ -1,0 +1,5 @@
+# TimeTrack-CLI Requirements
+# This project has zero dependencies - pure Python 3.7+
+# 
+# Optional dependencies for enhanced features:
+# rich>=13.0.0  # For enhanced terminal UI (optional)
